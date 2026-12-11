@@ -6,6 +6,12 @@ comparing variants on the same cases.
 
 Standard library only, Python 3.11+. See [docs/design.md](docs/design.md).
 
+## Capabilities
+
+- `prompt-lint`: Static checks of prompts and Agent Skills against published guidance
+- `behaviour-eval`: Runs prompt variants through the Claude CLI and compares them on the same cases
+- `regression-gate`: Fails CI when a prompt or skill gets worse
+
 ## Status
 
 All four phases: `lint`, `init`, `run`, `score`, `compare`, the model judge,
